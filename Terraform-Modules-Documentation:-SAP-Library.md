@@ -5,25 +5,25 @@ This document provides an overview and documentation for the Terraform modules l
 ## SAP Library Module
 
 ### Path
-[sap_library](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#5%2C9-5%2C9)
+[sap_library](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md)
 
 ### Description
 The SAP Library module is responsible for setting up the infrastructure needed for the SAP library. This includes creating storage accounts, setting up access policies, and configuring network settings. The SAP library serves as a central repository for storing SAP-related artifacts, such as installation media, configuration templates, and Terraform state files. It facilitates the management and deployment of SAP landscapes by providing a centralized storage solution.
 
 ### Inputs
-- [Agent_IP](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#12%2C3-12%2C3): Optional IP address for the agent.
-- [bootstrap](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#13%2C3-13%2C3): Indicates whether to bootstrap the SAP library.
-- [deployer](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#9%2C48-9%2C48): Configuration for the deployer.
-- [dns_label](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#16%2C3-16%2C3): The DNS label for the SAP library.
-- [dns_zone_names](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#17%2C3-17%2C3): DNS zone names for the SAP library.
-- [key_vault](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#19%2C3-19%2C3): Configuration for the Key Vault.
-- [naming](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#22%2C3-22%2C3): Naming conventions for the resources.
-- [storage_account_sapbits](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#26%2C3-26%2C3): Configuration for the storage account used for SAP bits.
-- [storage_account_tfstate](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/module.tf#27%2C3-27%2C3): Configuration for the storage account used for Terraform state files.
+- [Agent_IP](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Optional IP address for the agent.
+- [bootstrap](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Indicates whether to bootstrap the SAP library.
+- [deployer](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Configuration for the deployer.
+- [dns_label](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): The DNS label for the SAP library.
+- [dns_zone_names](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): DNS zone names for the SAP library.
+- [key_vault](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Configuration for the Key Vault.
+- [naming](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Naming conventions for the resources.
+- [storage_account_sapbits](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Configuration for the storage account used for SAP bits.
+- [storage_account_tfstate](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): Configuration for the storage account used for Terraform state files.
 
 ### Outputs
-- [created_resource_group_id](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/output.tf#7%2C9-7%2C9): The ID of the created resource group.
-- [created_resource_group_name](file:///c%3A/Users/heman/Downloads/sap-automation/sap-automation-main/deploy/terraform/run/sap_library/output.tf#12%2C9-12%2C9): The name of the created resource group.
+- [created_resource_group_id](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): The ID of the created resource group.
+- [created_resource_group_name](https://github.com/hemanth-damecharla/sdaf-docs/blob/docs/Terraform-docs/002_sap_library.md): The name of the created resource group.
 
 ### Example Usage
 ```hcl
