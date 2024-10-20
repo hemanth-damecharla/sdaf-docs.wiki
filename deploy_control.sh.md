@@ -1,5 +1,3 @@
-Here's a markdown explanation of the script's workflow, along with a mermaid diagram of the various function calls:
-
 # Control Plane Deployment Script Explanation
 
 This script is responsible for deploying the control plane for SAP workloads on Azure. It performs several key steps:
