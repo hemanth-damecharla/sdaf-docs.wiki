@@ -9,8 +9,8 @@ This wiki documents the terraform modules and their inputs and outputs.
 5. [SAP-Name Generator](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Terraform-Modules-Documentation:-SAP-Name-Generator)
 
 The shell scripts used for deployment are available here:
-1. [Prepare ControlPlane](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Deploying-the-control-plane)
-2. [deploy_controlplanev2](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Deploying-control-plane-v2)
+1. [Prepare Control Plane](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Deploying-the-control-plane)
+2. [Deploy Control Plance](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Deploying-control-plane-v2)
 3. [Prepare Library](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Preparing-the-library)
 4. [Deploy Workload Zone](https://github.com/hemanth-damecharla/sdaf-docs/wiki/Deploying-the-workload-zone)
 5. [SAP System Deployment](https://github.com/hemanth-damecharla/sdaf-docs/wiki/installer.sh)
